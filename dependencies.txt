@@ -1,0 +1,4 @@
+Rust (Cargo)
+Milvus (cloud.zilliz.com)
+
+ToDo(Hari): Try dockerised dev env
